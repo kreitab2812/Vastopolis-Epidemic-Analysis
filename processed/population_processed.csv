@@ -1,14 +1,3 @@
-Zone_Name,Population_Density,Daytime_Population,issue_flag,outlier_flag
-Cornertown,59524,59226,False,False
-Downtown,89286,258928,False,False
-Eastside,178571,125000,False,False
-Lakeside,297619,181548,False,False
-Northville,119048,95238,False,False
-Plainville,208333,147916,False,False
-Riverside,238095,230952,False,False
-Smogtown,29762,27976,False,False
-Southville,178571,110714,False,False
-Suburbia,446429,392858,True,True
-Uptown,29762,116072,False,False
-Villa,178571,173214,False,False
-Westside,148810,282739,False,False
+version https://git-lfs.github.com/spec/v1
+oid sha256:a9f270508f16769bc5f3f40ceab69a9c837fdeef78f03c2a5c53af6b1f9f5995
+size 536
