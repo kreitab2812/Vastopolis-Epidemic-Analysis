@@ -78,3 +78,5 @@ def is_symptom(val):
 df_stats_viz = df_stats[df_stats['keyword'].apply(is_symptom)]
 df_loc_viz = df_loc[df_loc['keyword'].apply(is_symptom)]
 
+
+
