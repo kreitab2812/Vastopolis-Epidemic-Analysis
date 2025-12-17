@@ -14,13 +14,14 @@
 
 | Thành viên | MSSV | Vai trò chính |
 | :--- | :--- | :--- |
-| Đinh Mạnh Cường | [24022274] | [Setup code, git, qa, báo cáo] |
-| Trịnh Minh Đức | [24022298] | [Xử lý và làm sạch data, figures, report] |
-| Dương Đức Minh | [24022400] | [Tổng hợp, figures, report] |
+| Đinh Mạnh Cường | 24022274 | [Setup code, git, qa, reports] |
+| Trịnh Minh Đức | 24022298 | [Xử lý và làm sạch data, figures, reports] |
+| Dương Đức Minh | 24022400 | [Tổng hợp data, figures, reports] |
 
 **Phạm vi dữ liệu phân công:**
 * Thời gian: 12/05/2011 – 15/05/2011 (4 ngày)
-* Dữ liệu: Thời tiết (Weather) và Microblogs
+* Dữ liệu: Thời tiết (weather, wind direction, wind speed), Microblogs (text và tọa độ),
+population(dữ liệu dân số các vùng), map Vastopolis.
 
 ---
 
@@ -42,6 +43,7 @@ Nhóm 2.4 tập trung xử lý dữ liệu trong giai đoạn cao điểm dịch
 * Xây dựng quy trình ETL (Extract – Transform – Load) tự động.
 * Đảm bảo chất lượng dữ liệu (QA) thông qua các luật kiểm tra logic.
 * Trực quan hóa dữ liệu theo không gian (Geospatial) và thời gian (Time Series).
+* Phân tích nâng cao, đưa ra dự đoán và kết luận.
 
 ---
 
