@@ -1,16 +1,9 @@
+import os
 import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
-from wordcloud import WordCloud
-import matplotlib.image as mpimg
-import matplotlib.animation as animation
-from matplotlib.backends.backend_pdf import PdfPages
-from PIL import Image as PILImage
-from IPython.display import display, Image
-import os
-import sys
 import matplotlib as mpl
+import matplotlib.pyplot as plt
+
 #-------------
 #setting luu file pdf vector
 mpl.use("pdf")   # backend vector
