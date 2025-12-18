@@ -11,7 +11,6 @@ from IPython.display import display, Image
 import os
 import sys
 import matplotlib as mpl
-
 #-------------
 #setting luu file pdf vector
 mpl.use("pdf")   # backend vector
@@ -66,11 +65,13 @@ for filename in all_stats_files:
 
         file_path = os.path.join(stat_dir, filename)
         df_temp = pd.read_csv(file_path)
+        df_temp['average_wind_speed'] = df_temp['average_wind_speed'].fillna(0)
         df_temp['time'] = pd.to_datetime(f"2011-{month}-{day} {hour}:00:00")
         stats_dataframes.append(df_temp)
 
 #dataframe tu cac csv time_keyword_weather trong ngay 12/5-15/5
 df_stats = pd.concat(stats_dataframes, ignore_index=True)
+
 #--------------------
 
 
