@@ -1,10 +1,185 @@
-pandas
-numpy
-matplotlib
-seaborn
-wordcloud
-Pillow
-spacy
-scikit-learn
-statsmodels
-ipython
+# =============================================================================
+# REQUIREMENTS.TXT - BTLXLDL Project (Python 3.13.7)
+# =============================================================================
+# Cài đặt: pip install -r requirements.txt
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# CORE DATA PROCESSING
+# -----------------------------------------------------------------------------
+pandas==2.2.3             
+numpy==2.1.3               
+scipy==1.14.1              
+
+# -----------------------------------------------------------------------------
+# DATA VISUALIZATION
+# -----------------------------------------------------------------------------
+matplotlib==3.9.2          # Basic plotting (line, bar, scatter plots)
+seaborn==0.13.2            # Statistical visualization (heatmaps, distributions)
+plotly==5.24.1             # Interactive web-based charts
+
+# -----------------------------------------------------------------------------
+# IMAGE & TEXT PROCESSING
+# -----------------------------------------------------------------------------
+
+Pillow==11.0.0
+
+# -----------------------------------------------------------------------------
+# 4. TEXT PROCESSING & NLP
+# -----------------------------------------------------------------------------
+
+# WordCloud - Generate word clouds từ text data
+# Dùng cho: visualize keywords, triệu chứng bệnh, microblogs text analysis
+# File sử dụng: visualization_graphs.ipynb, microblogs_processed.ipynb
+wordcloud==1.9.4
+
+# spaCy - Industrial-strength NLP library (optional nếu cần advanced NLP)
+# Dùng cho: tokenization, POS tagging, NER (nếu phân tích text sâu)
+# File sử dụng: microblogs_processed.ipynb (nếu có text processing)
+# Note: Cần download model sau khi install: python -m spacy download en_core_web_sm
+spacy==3.8.2
+
+# -----------------------------------------------------------------------------
+# 5. JUPYTER NOTEBOOK SUPPORT
+# -----------------------------------------------------------------------------
+
+Pillow==11.0.0             # Image processing (PNG, JPEG), used for zone mapping
+wordcloud==1.9.3           # Generate word clouds from text data
+
+# -----------------------------------------------------------------------------
+# JUPYTER NOTEBOOK ENVIRONMENT
+# -----------------------------------------------------------------------------
+jupyter==1.1.1             # Interactive computing environment for .ipynb files
+ipython==8.29.0            # Enhanced Python shell with display() support
+ipykernel==6.29.5          # Python kernel for Jupyter notebooks
+ipywidgets==8.1.5          # Interactive widgets (sliders, dropdowns)
+nbformat==5.10.4           # Read/write Jupyter notebook format
+
+# -----------------------------------------------------------------------------
+# FILE I/O & DATA FORMATS
+# -----------------------------------------------------------------------------
+openpyxl==3.1.5            # Read/write modern Excel files (.xlsx)
+python-dateutil==2.9.0.post0  # Date parsing and timezone handling
+pytz==2024.2               # Timezone definitions for time series
+
+# -----------------------------------------------------------------------------
+# STATISTICAL & MACHINE LEARNING (Optional)
+# -----------------------------------------------------------------------------
+scikit-learn==1.5.2        # ML algorithms (clustering, classification, regression)
+# Dùng cho: regression, ANOVA, time series analysis, statistical tests
+# File sử dụng: qa_analysis.ipynb, wind_affect_disease.ipynb (statistical analysis)
+statsmodels==0.14.4
+
+# -----------------------------------------------------------------------------
+# 8. PERFORMANCE & OPTIMIZATION
+# -----------------------------------------------------------------------------
+
+# tqdm - Progress bars cho loops và iterations
+# Dùng cho: hiển thị progress khi xử lý large datasets
+# File sử dụng: microblogs_processed.ipynb, data_processed.ipynb
+tqdm==4.67.1
+
+# joblib - Lightweight pipelining và caching
+# Dùng cho: parallel processing, speed up computations
+joblib==1.4.2
+
+# numexpr - Fast numerical expression evaluator
+# Dùng cho: speed up pandas/numpy operations
+numexpr==2.10.1
+
+# -----------------------------------------------------------------------------
+# 9. UTILITY & HELPER LIBRARIES
+# -----------------------------------------------------------------------------
+
+# pathlib - Object-oriented filesystem paths (built-in Python 3.4+)
+# Dùng cho: Path operations trong kpi.ipynb, graphs_for_analyse.ipynb
+statsmodels==0.14.4        # Statistical modeling, time series, hypothesis testing
+
+# =============================================================================
+# INSTALLATION INSTRUCTIONS
+# =============================================================================
+# 
+# 1. Create virtual environment (RECOMMENDED):
+#    python3.13 -m venv venv
+#    
+# 2. Activate:
+#    - Windows: venv\Scripts\activate
+#    - Linux/Mac: source venv/bin/activate
+#    
+# 3. Upgrade pip:
+#    python -m pip install --upgrade pip
+#    
+# 4. Install requirements:
+#    pip install -r requirements.txt
+#
+# 5. Verify:
+#    python -c "import pandas; import numpy; import matplotlib; print('✓ OK')"
+#
+# =============================================================================
+# NOTES
+# =============================================================================
+# - Python 3.13.7 required
+# - All versions tested and compatible with Python 3.13.7
+# - Built-in modules (pathlib, re, collections) không cần install
+# =============================================================================
+# -----------------------------------------------------------------------------
+# 
+# ⚠️  Python 3.13 là phiên bản MỚI NHẤT (released October 2024)
+# 
+# Compatibility Issues có thể gặp:
+# - Một số packages có thể chưa có pre-built wheels cho Python 3.13
+# - Có thể cần compile từ source (cần C compiler)
+# 
+# Solutions nếu gặp lỗi:
+# 1. Downgrade xuống Python 3.12.x (STABLE hơn, recommended):
+#    - Python 3.12.7 có full support từ tất cả packages
+#    
+# 2. Install from source với compiler:
+#    pip install --no-binary :all: <package-name>
+#    
+# 3. Dùng conda thay vì pip (có nhiều pre-built packages):
+#    conda create -n btlxldl python=3.13
+#    conda activate btlxldl
+#    conda install pandas numpy matplotlib seaborn
+#    
+# 4. Check compatibility trước:
+#    https://pypi.org/<package-name>/ → Check "Programming Language :: Python :: 3.13"
+#
+# Recommended Python Versions:
+# - Python 3.12.7: STABLE, full package support ✅
+pypi.org
+23:50
+Moi
+# =============================================================================
+# REQUIREMENTS.TXT - BTLXLDL Project
+# =============================================================================
+# Cài đặt: pip install -r requirements.txt
+# =============================================================================
+
+# Core Data Processing
+pandas==2.2.3              # DataFrame, CSV processing
+numpy==2.1.3               # Numerical computing
+scipy==1.14.1              # Scientific computing
+
+# Visualization
+matplotlib==3.9.2          # Basic plotting
+seaborn==0.13.2            # Statistical charts
+plotly==5.24.1             # Interactive charts
+
+# Image & Text
+Pillow==11.0.0             # Image processing
+wordcloud==1.9.3           # Word cloud generation
+
+# Jupyter Notebook
+jupyter==1.1.1             # Jupyter environment
+ipython==8.29.0            # Enhanced Python shell
+ipykernel==6.29.5          # Jupyter kernel
+ipywidgets==8.1.5          # Interactive widgets
+
+# =============================================================================
+# INSTALLATION
+# =============================================================================
+# 1. Create venv: python -m venv venv
+# 2. Activate: venv\Scripts\activate (Windows) / source venv/bin/activate (Linux)
+# 3. Install: pip install -r requirements.txt
+# =============================================================================
